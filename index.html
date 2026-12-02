@@ -1713,6 +1713,50 @@
   @media (max-width:900px){#module-alavanc .av-sim{grid-template-columns:1fr}}
   @media (max-width:720px){#module-alavanc .av-steps,#module-alavanc .av-risks,#module-alavanc .av-kpis{grid-template-columns:1fr}#module-alavanc .av-sum{grid-template-columns:repeat(2,1fr)}}
   /* ===== MODULE:ALAVANCAGEM:CSS:END ===== */
+  /* ===== MODULE:EVOLUTION:CSS:START ===== */
+  #module-evolution .ev-grid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start}
+  @media(max-width:900px){#module-evolution .ev-grid{grid-template-columns:minmax(0,1fr)}}
+  #module-evolution fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 6px;min-width:0}
+  #module-evolution legend{font-family:var(--f-display);font-weight:600;font-size:14px;padding:0 0 6px}
+  #module-evolution label{display:block;font-size:12.5px;color:var(--muted);margin:8px 0 3px}
+  #module-evolution input,#module-evolution select{width:100%;font:15px var(--f-body);padding:8px 10px;border:1px solid var(--line-strong);border-radius:6px;background:var(--card);color:var(--ink);min-height:42px}
+  #module-evolution input:focus-visible,#module-evolution select:focus-visible,#module-evolution button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+  #module-evolution .ev-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  #module-evolution .ev-chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px;margin:10px 0}
+  #module-evolution .ev-chk input{width:18px;min-height:18px;height:18px}
+  #module-evolution input[type=range]{-webkit-appearance:auto;appearance:auto;padding:0;border:0;accent-color:var(--teal);background:none;height:28px;min-height:28px}
+  #module-evolution .ev-seg{display:flex;border:1px solid var(--line-strong);border-radius:6px;overflow:hidden;background:var(--card)}
+  #module-evolution .ev-seg button{flex:1;font:600 13.5px var(--f-body);padding:9px 6px;border:0;background:none;color:var(--ink);cursor:pointer;min-height:42px}
+  #module-evolution .ev-seg button.on{background:var(--ink);color:#fff}
+  #module-evolution .ev-kpis{display:grid;grid-template-columns:minmax(0,1.8fr) repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+  @media(max-width:700px){#module-evolution .ev-kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#module-evolution .ev-big{grid-column:1/-1}}
+  #module-evolution .ev-k{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+  #module-evolution .ev-k b{display:block;font-family:var(--f-mono);font-size:clamp(14px,1.15vw,17px);white-space:nowrap;font-variant-numeric:tabular-nums}
+  #module-evolution .ev-k span{font-size:12.5px;color:var(--muted)}
+  #module-evolution .ev-big{background:var(--ink);border-color:var(--ink);color:#fff}
+  #module-evolution .ev-big b{font-size:clamp(22px,2.2vw,30px);color:#E9C98B}
+  #module-evolution .ev-big span{color:#AFC2BD}
+  #module-evolution .ev-fig{position:relative;min-height:340px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+  #module-evolution .ev-fig>svg{position:absolute;inset:0;width:100%;height:100%}
+  #module-evolution .ev-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin:8px 0 0}
+  #module-evolution .ev-leg i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px;border-radius:2px}
+  #module-evolution .ev-note{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+  #module-evolution .ev-warn{background:#F2E8D6;border-radius:6px;padding:10px 12px;font-size:13.5px;margin:10px 0 0}
+  #module-evolution h2{font-family:var(--f-display);font-weight:600;font-size:clamp(19px,2.4vw,24px);margin:28px 0 10px}
+  #module-evolution .ev-scroll{overflow-x:auto}
+  #module-evolution table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums;background:var(--card)}
+  #module-evolution th,#module-evolution td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  #module-evolution th:first-child,#module-evolution td:first-child{text-align:left}
+  #module-evolution th{font-weight:600;color:var(--muted);font-size:12.5px}
+  #module-evolution td{font-family:var(--f-mono)}
+  #module-evolution tr.hl td{background:#F2E8D6;font-weight:600}
+  #module-evolution .ev-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  #module-evolution .ev-cards .ev-k{padding:16px 18px}
+  #module-evolution .ev-cards h3{font-family:var(--f-display);margin:0 0 6px;font-size:16px;font-weight:600}
+  #module-evolution .ev-cards p{margin:0 0 8px;font-size:14px}
+  #module-evolution details{margin-top:14px}
+  #module-evolution details summary{cursor:pointer;font-weight:600;padding:8px 0}
+  /* ===== MODULE:EVOLUTION:CSS:END ===== */
 
   /* ===== SHARED:CSS:VISITORGATE:START (tela de nome antes de entrar) ===== */
   .vg-overlay{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at 28% 18%, rgba(44,107,102,.30), transparent 55%), var(--ink);display:flex;align-items:center;justify-content:center;padding:20px}
@@ -1783,7 +1827,7 @@
     @page{size:A4;margin:14mm 14mm 16mm}
     body{background:#fff;font-size:11pt}
     /* PRINT:HIDE-MODULES:LIST — adicione aqui o #id do <section class="module"> de cada módulo novo (exceto o que efetivamente imprime) */
-    .sidebar,.mod-topbar,#module-cartas,#module-recados,#module-links,#module-guia,#module-comparador,#module-dolar,#module-etf,#module-exterior,#module-sucessao,#module-consorcio,#module-operacional,#module-imovel,#module-alavanc,#module-pipe,#report-dolar,.masthead,.tabbar,#panel-sim,#panel-guia,#panel-ajuda,#panel-cliente,footer,.actions,.wn-fab,.wn-panel{display:none!important}
+    .sidebar,.mod-topbar,#module-cartas,#module-recados,#module-links,#module-guia,#module-comparador,#module-dolar,#module-etf,#module-exterior,#module-sucessao,#module-consorcio,#module-operacional,#module-imovel,#module-alavanc,#module-evolution,#module-pipe,#report-dolar,.masthead,.tabbar,#panel-sim,#panel-guia,#panel-ajuda,#panel-cliente,footer,.actions,.wn-fab,.wn-panel{display:none!important}
     .app,.app-main,.module{display:block!important}
     #report{display:block!important;color:#111;max-width:none}
     .rep-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:18px}
@@ -1946,6 +1990,10 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20"/><path d="M4 21V10l5-4 5 4v11"/><path d="M14 21V13l4-3 4 3v8"/><path d="M8 21v-4h2v4"/></svg>
         Carteira de imóveis
       </button>
+      <button class="side-item" data-module="module-evolution" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="14 7 21 7 21 14"/></svg>
+        Plano Evolution
+      </button>
       <!-- MODULE:REGISTRY:SIDEBAR:END -->
       <span class="side-sec">Em breve</span>
       <span class="side-item soon">Mais módulos a caminho</span>
@@ -1971,6 +2019,7 @@
       <!-- <button class="mt-item" data-module="module-consorcio" type="button">Consórcio</button> -->
       <button class="mt-item" data-module="module-imovel" type="button">Comparador consórcio</button>
       <button class="mt-item" data-module="module-alavanc" type="button">Carteira de imóveis</button>
+      <button class="mt-item" data-module="module-evolution" type="button">Plano Evolution</button>
       <!-- MODULE:REGISTRY:TOPBAR:END -->
       <span class="mt-item soon">Em breve</span>
     </div>
@@ -5003,6 +5052,109 @@ Abraço,
       </main>
     </section>
     <!-- MODULE:ALAVANCAGEM:HTML:END -->
+    <!-- MODULE:EVOLUTION:HTML:START -->
+    <section class="module" id="module-evolution" hidden>
+      <header class="masthead">
+        <div class="wrap">
+          <p class="eyebrow">Offshore &middot; Plano Evolution</p>
+          <h1 id="ev-title">Quanto vira o aporte <b>em dólar</b></h1>
+          <p class="lede" id="ev-headline">Aportes regulares no Evolution com todas as taxas, bônus de fidelidade, alocação extra, câmbio e cenários de mercado.</p>
+        </div>
+      </header>
+      <main class="wrap" style="padding-top:26px;padding-bottom:60px">
+      <div class="ev-grid">
+      <form id="ev-f" autocomplete="off">
+        <fieldset><legend>Cliente e aporte</legend>
+          <label for="ev-cli">Simulação para</label><input id="ev-cli" placeholder="Nome do cliente">
+          <label>Moeda do aporte</label>
+          <div class="ev-seg" id="ev-cur"><button type="button" data-v="BRL" class="on">R$</button><button type="button" data-v="USD">US$</button></div>
+          <div class="ev-two">
+            <div><label for="ev-ap">Aporte por ano</label><input id="ev-ap" type="number" min="0" step="100" value="60000"></div>
+            <div><label for="ev-freq">Frequência</label><select id="ev-freq"><option value="m">Mensal</option><option value="a">Anual</option></select></div>
+          </div>
+          <p class="ev-note" id="ev-apnote"></p>
+          <div class="ev-two">
+            <div><label for="ev-term">Prazo do plano</label><select id="ev-term"><option>5</option><option>10</option><option>15</option><option selected>20</option><option>25</option></select></div>
+            <div><label for="ev-exit">Resgate no ano</label><input id="ev-exit" type="number" min="1" max="25" value="15"></div>
+          </div>
+        </fieldset>
+        <fieldset><legend>Carteira e cenário</legend>
+          <label>Carteira</label>
+          <div class="ev-seg" id="ev-port"><button type="button" data-v="sp">S&amp;P 500</button><button type="button" data-v="6040" class="on">60/40</button><button type="button" data-v="cus">Outra</button></div>
+          <div class="ev-two">
+            <div><label for="ev-mu">Retorno médio a.a. (geom.)</label><input id="ev-mu" type="number" step="0.1" value="8.3"></div>
+            <div><label for="ev-sd">Desvio padrão anual</label><input id="ev-sd" type="number" step="0.1" value="12"></div>
+          </div>
+          <label for="ev-k">Cenário: <strong id="ev-klab">média</strong></label>
+          <input id="ev-k" type="range" min="-2" max="2" step="0.5" value="0">
+          <label for="ev-ter">Taxa dos fundos (TER) a.a.</label><input id="ev-ter" type="number" step="0.05" value="0.2">
+        </fieldset>
+        <fieldset><legend>Câmbio</legend>
+          <div class="ev-two">
+            <div><label for="ev-fx">Dólar hoje (R$)</label><input id="ev-fx" type="number" step="0.01" value="5.00"></div>
+            <div><label for="ev-dep">Alta do dólar a.a. (%)</label><input id="ev-dep" type="number" step="0.5" value="4"></div>
+          </div>
+          <p class="ev-note">Desde 2000 o dólar subiu em média perto de 4,5% a.a. contra o real. Atualize a cotação do dia.</p>
+        </fieldset>
+        <fieldset><legend>Cenário de crise</legend>
+          <select id="ev-cri" aria-label="Tipo de crise"><option value="none">Sem crise</option><option value="br">Crise Brasil (tipo 2002/2015)</option><option value="gl">Crise global (tipo 2008)</option><option value="cus">Personalizada</option></select>
+          <div class="ev-two">
+            <div><label for="ev-cy">Ano da crise</label><input id="ev-cy" type="number" min="1" max="25" value="5"></div>
+            <div><label for="ev-cfx">Alta do dólar no ano (%)</label><input id="ev-cfx" type="number" step="5" value="45"></div>
+          </div>
+          <div class="ev-two">
+            <div><label for="ev-cas">Queda da carteira (%)</label><input id="ev-cas" type="number" step="5" value="0"></div>
+            <div><label for="ev-cdev">Câmbio devolve (%)</label><input id="ev-cdev" type="number" step="10" value="50"></div>
+          </div>
+          <label class="ev-chk"><input id="ev-crec" type="checkbox" checked> Carteira recupera a tendência em 3 anos</label>
+        </fieldset>
+        <fieldset><legend>Taxas do plano e impostos</legend>
+          <div class="ev-two">
+            <div><label for="ev-fs">Estrutura (% ao mês)</label><input id="ev-fs" type="number" step="0.005" value="0.125"></div>
+            <div><label for="ev-pf">Apólice (US$/mês)</label><input id="ev-pf" type="number" step="1" value="7"></div>
+          </div>
+          <div class="ev-two">
+            <div><label for="ev-a1">Adm. anos 1–10 (% a.a.)</label><input id="ev-a1" type="number" step="0.05" value="1.9"></div>
+            <div><label for="ev-a2">Adm. ano 11+ (% a.a.)</label><input id="ev-a2" type="number" step="0.05" value="0.35"></div>
+          </div>
+          <label class="ev-chk"><input id="ev-bon" type="checkbox" checked> Cliente mantém o bônus de fidelidade</label>
+          <label class="ev-chk"><input id="ev-ir" type="checkbox" checked> Descontar IR de 15% no resgate</label>
+          <label for="ev-rf">Renda fixa Brasil, líquida (% a.a.)</label><input id="ev-rf" type="number" step="0.5" value="9">
+        </fieldset>
+      </form>
+      <section aria-live="polite">
+        <div class="ev-kpis" id="ev-kpis"></div>
+        <div class="ev-seg" id="ev-view" style="max-width:260px;margin-bottom:8px"><button type="button" data-v="BRL" class="on">Ver em R$</button><button type="button" data-v="USD">Ver em US$</button></div>
+        <div class="ev-fig"><svg id="ev-ch" role="img" aria-label="Evolução do saldo por ano"></svg></div>
+        <div class="ev-leg" id="ev-leg"></div>
+        <div id="ev-warns"></div>
+        <h2>Cinco cenários de mercado</h2>
+        <p class="ev-note" id="ev-scnote"></p>
+        <div class="ev-scroll"><table id="ev-sc"></table></div>
+      </section>
+      </div>
+
+      <h2>Por que dólar, e por que fora do Brasil</h2>
+      <div class="ev-cards">
+        <div class="ev-k"><h3>O dólar é o seguro do brasileiro</h3><p>Nas crises brasileiras o real derrete: o dólar subiu cerca de 50% em 2002, quase 50% em 2015 e uns 30% em 2020. O patrimônio em dólar sobe justamente quando o resto do patrimônio do cliente cai.</p><p class="ev-note">Use o cenário de crise para mostrar o efeito.</p></div>
+        <div class="ev-k"><h3>Outra jurisdição</h3><p>Os ativos ficam sob a custódia e a lei de outro país, fora do sistema bancário brasileiro. Isso diversifica o risco de medidas extremas, como o bloqueio de contas do Plano Collor em 1990.</p><p class="ev-note">Não é blindagem: o plano é declarado no IR e responde por dívidas do titular.</p></div>
+        <div class="ev-k"><h3>Regras para não perder o bônus</h3><p>Todos os aportes pagos dentro da carência, sem reduzir aporte e sem saque parcial. Cumprindo isso, a multa de resgate é dispensada no fim do 15º ano em qualquer prazo.</p><p class="ev-note">Escolha um aporte que o cliente aguente por 15 anos.</p></div>
+      </div>
+
+      <details><summary>Ano a ano</summary><div class="ev-scroll"><table id="ev-yt"></table></div></details>
+      <details><summary>Premissas do cálculo</summary>
+      <ul class="ev-note">
+        <li>Retornos em dólar. S&amp;P 500 com dividendos: média geométrica de 9,9% a.a. e desvio de ~19,5% (1928–2024, dados de Damodaran/NYU). 60/40 com rebalanceamento anual: estimativa de ~8,3% a.a. e ~12% de desvio, a partir das mesmas séries (S&amp;P 500 e Treasury de 10 anos).</li>
+        <li>Os cenários de ±1 e ±2 desvios usam o desvio do retorno anualizado no prazo (desvio anual ÷ √anos). O leque do gráfico vem de 1.500 simulações aleatórias e mostra a faixa entre os 10% piores e os 10% melhores casos.</li>
+        <li>Taxas de administração e de estrutura cobradas mês a mês sobre o saldo. Bônus de 7,5% dos aportes dos anos 1–10 creditado no fim do 10º ano, e 5% a cada bloco de 5 anos depois disso. Sem bônus em prazos menores que 10 anos. Alocação extra pela faixa de aporte anual (até 105%).</li>
+        <li>O aporte é fixo em dólar. Com aporte informado em reais, ele é convertido pelo câmbio de hoje, e o custo em reais sobe junto com o dólar nos anos seguintes.</li>
+        <li>IR de 15% sobre o ganho em reais no resgate. Confirme com o contador a base de cálculo conforme a Lei 14.754/2023.</li>
+        <li>Resgate antes do 15º ano (e antes do vencimento) tem multa, que não está modelada aqui.</li>
+      </ul></details>
+      <p class="ev-note">Simulação ilustrativa, não é promessa de rentabilidade. Rentabilidade passada não garante rentabilidade futura. Valores conforme as condições do plano Evolution informadas; confirme no regulamento.</p>
+      </main>
+    </section>
+    <!-- MODULE:EVOLUTION:HTML:END -->
 
   </div>
 </div>
@@ -11760,6 +11912,114 @@ function initAlavanc(){
   render();
 }
 /* ===== MODULE:ALAVANCAGEM:JS:END ===== */
+/* ===== MODULE:EVOLUTION:JS:START ===== */
+function initEvolution(){
+const $=id=>document.getElementById('ev-'+id);
+if(!$('f'))return;
+const fU=v=>(v<0?'−':'')+'US$ '+Math.abs(Math.round(v)).toLocaleString('pt-BR'), fR=v=>(v<0?'−':'')+'R$ '+Math.abs(Math.round(v)).toLocaleString('pt-BR');
+const pc=(v,d=2)=>(v*100).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})+'%';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur='BRL',port='6040',view='BRL';
+const PRESET={sp:[9.9,19.5],'6040':[8.3,12]};
+const CRI={br:[45,0,50],gl:[30,-35,50]};
+const num=id=>parseFloat($(id).value)||0;
+const tier=c=>c>=13500?1.05:c>=7200?1.04:c>=5400?1.03:c>=3600?1.02:c>=1800?1.01:1;
+
+function seg(id,cb){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $(id).children)x.classList.toggle('on',x===b);cb(b.dataset.v);run()})}
+seg('cur',v=>{const fx=num('fx')||5;$('ap').value=Math.round(v==='USD'?num('ap')/fx:num('ap')*fx);cur=v});
+seg('port',v=>{port=v;if(PRESET[v]){$('mu').value=PRESET[v][0];$('sd').value=PRESET[v][1]}});
+seg('view',v=>{view=v});
+$('cri').addEventListener('change',()=>{const c=CRI[$('cri').value];if(c){$('cfx').value=c[0];$('cas').value=c[1];$('cdev').value=c[2]}run()});
+$('f').addEventListener('input',e=>{if(e.target.id==='mu'||e.target.id==='sd'){port='cus';for(const x of $('port').children)x.classList.toggle('on',x.dataset.v==='cus')}run()});
+$('f').addEventListener('submit',e=>e.preventDefault());
+
+function P(){
+  const term=+$('term').value, exit=Math.max(1,Math.min(term,Math.round(num('exit'))||term));
+  const fx0=num('fx')||5, ap=num('ap');
+  return {term,exit,fx0,usd:cur==='USD'?ap:ap/fx0,mon:$('freq').value==='m',mu:num('mu')/100,sd:num('sd')/100,k:+$('k').value,
+    ter:num('ter')/100,dep:num('dep')/100,cri:$('cri').value,cy:Math.round(num('cy')),cfx:num('cfx')/100,cas:num('cas')/100,cdev:num('cdev')/100,crec:$('crec').checked,
+    fs:num('fs')/100,pf:num('pf'),a1:num('a1')/100,a2:num('a2')/100,bon:$('bon').checked,ir:$('ir').checked,rf:num('rf')/100}
+}
+function fxPath(p){const a=[p.fx0];for(let y=1;y<=p.exit;y++){let m=1;if(p.cri!=='none'&&y>=p.cy){const d=y===p.cy?0:y===p.cy+1?p.cdev/2:p.cdev;m=1+p.cfx*(1-d)}a.push(p.fx0*(1+p.dep)**y*m)}return a}
+function shock(p,r){if(p.cri==='none'||!p.cas)return r;const o=r.slice(),c=p.cy-1;if(c<o.length){o[c]=(1+o[c])*(1+p.cas)-1;if(p.crec)for(let j=1;j<=3&&c+j<o.length;j++)o[c+j]=(1+o[c+j])*(1+p.cas)**(-1/3)-1}return o}
+
+function sim(p,rets,fx){
+  const alloc=tier(p.usd);let v=0,fees=0,bon=0,cBRL=0,rfv=0;const rows=[],flows=[];
+  for(let y=1;y<=p.exit;y++){
+    const r=rets[y-1],gm=(1+r)**(1/12),adm=y<=10?p.a1:p.a2,cy=p.usd*fx[y-1];let f0=fees;
+    cBRL+=cy;rfv=(rfv+cy)*(1+p.rf);flows.push(y-1+(p.mon?.5:0));
+    for(let m=0;m<12;m++){
+      if(!p.mon&&m===0||p.mon){const c=p.mon?p.usd/12:p.usd;v+=c*alloc}
+      v*=gm*(1-p.ter/12);const fee=v*(p.fs+adm/12)+p.pf;v-=fee;fees+=fee;
+    }
+    let b=0;if(p.bon&&p.term>=10&&y<=p.term&&y%5===0&&y>=10){b=p.usd*(y===10?10*.075:5*.05);v+=b;bon+=b}
+    rows.push({y,c:p.usd,cy,fx:fx[y],v,fee:fees-f0,b,rf:rfv});
+  }
+  const fxE=fx[p.exit],gain=v*fxE-cBRL,tax=p.ir?Math.max(0,gain)*.15:0;
+  return {v,fees,bon,cBRL,rfv,rows,flows,fxE,netU:v-tax/fxE,netR:v*fxE-tax,extra:(alloc-1)*p.usd*p.exit}
+}
+function irr(times,amts,T,F){let lo=-.9,hi=1;const f=r=>{let s=0;for(let i=0;i<times.length;i++)s+=amts[i]*(1+r)**(T-times[i]);return s-F};for(let i=0;i<80;i++){const m=(lo+hi)/2;f(m)>0?hi=m:lo=m}return (lo+hi)/2}
+function irrU(p,s,F){return irr(s.flows,s.flows.map(()=>p.usd),p.exit,F)}
+function irrR(p,s,F){return irr(s.flows,s.rows.map(r=>r.cy),p.exit,F)}
+
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function mc(p,fx){
+  const R=rng(42),ar=p.mu+p.sd*p.sd/2,sl=Math.sqrt(Math.log(1+(p.sd/(1+ar))**2)),ml=Math.log(1+p.mu),N=1500,paths=[];
+  for(let i=0;i<N;i++){const r=[];for(let y=0;y<p.exit;y++){const z=Math.sqrt(-2*Math.log(R()||1e-9))*Math.cos(2*Math.PI*R());r.push(Math.exp(ml+sl*z)-1)}paths.push(sim(p,shock(p,r),fx).rows.map(x=>x.v))}
+  const q=(a,t)=>a[Math.floor(t*(a.length-1))],out=[];
+  for(let y=0;y<p.exit;y++){const a=paths.map(x=>x[y]).sort((m,n)=>m-n);out.push([q(a,.1),q(a,.5),q(a,.9)])}
+  const tot=p.usd*p.exit,loss=paths.filter(x=>x[p.exit-1]<tot).length/N;return {b:out,loss}
+}
+
+function draw(p,base,band){
+  const s=$('ch'),W=s.clientWidth,H=s.clientHeight;if(!W)return;const sm=W<520,L=sm?52:72,Rm=12,T=14,B=30;
+  const k=y=>view==='BRL'?base.rows[y].fx:1,ser=(fn)=>base.rows.map((r,i)=>fn(r,i)*k(i));
+  const p10=ser((r,i)=>band.b[i][0]),p90=ser((r,i)=>band.b[i][2]),med=ser((r,i)=>band.b[i][1]),sc=ser(r=>r.v);
+  let cum=0;const ct=base.rows.map(r=>(cum+=view==='BRL'?r.cy:r.c));
+  const rf=view==='BRL'?base.rows.map(r=>r.rf):null;
+  const mx=Math.max(...p90,...sc,...(rf||[0]))*1.05,n=base.rows.length;
+  const X=i=>L+(W-L-Rm)*(n===1?1:i/(n-1)),Yv=v=>T+(H-T-B)*(1-v/mx);
+  const line=(a,c,d='')=>`<polyline fill="none" stroke="${c}" stroke-width="2.4" ${d} points="${a.map((v,i)=>X(i)+','+Yv(v)).join(' ')}"/>`;
+  const st=10**Math.floor(Math.log10(mx/4)),step=[1,2,2.5,5,10].map(m=>m*st).find(m=>mx/m<=5);let g='';
+  for(let v=0;v<=mx;v+=step){const lab=v>=1e6?(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi':Math.round(v/1e3)+' mil';g+=`<line x1="${L}" x2="${W-Rm}" y1="${Yv(v)}" y2="${Yv(v)}" stroke="var(--line)"/><text x="${L-8}" y="${Yv(v)+4}" text-anchor="end" font-size="12" fill="var(--muted)">${lab}</text>`}
+  for(let i=0;i<n;i++)if(!sm||i%5===4||i===0)g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--muted)">${i+1}</text>`;
+  const area=`<polygon fill="var(--teal)" opacity=".14" points="${p90.map((v,i)=>X(i)+','+Yv(v)).join(' ')} ${p10.map((v,i)=>X(i)+','+Yv(v)).reverse().join(' ')}"/>`;
+  s.innerHTML=g+area+line(ct,'var(--muted)','stroke-dasharray="2 4"')+(rf?line(rf,'var(--brass)','stroke-dasharray="6 4"'):'')+line(med,'var(--teal)','opacity=".55"')+line(sc,'var(--ink)');
+  $('leg').innerHTML=`<span><i style="background:var(--ink)"></i>Evolution, cenário escolhido</span><span><i style="background:var(--teal);opacity:.4;height:10px"></i>Faixa de 80% dos cenários</span>${rf?'<span><i style="background:var(--brass)"></i>Renda fixa Brasil</span>':''}<span><i style="background:var(--muted)"></i>Total aportado</span>`;
+}
+
+let last;
+function run(){
+  const p=P();if(+$('exit').value>p.term)$('exit').value=p.term;
+  $('klab').textContent=p.k===0?'média histórica':(p.k>0?'+':'')+String(p.k).replace('.',',')+' desvio'+(Math.abs(p.k)>1?'s':'');
+  const fx=fxPath(p),ann=p.mu+p.k*p.sd/Math.sqrt(p.exit),s=sim(p,shock(p,Array(p.exit).fill(ann)),fx),band=mc(p,fx);
+  const tU=p.usd*p.exit,iu=irrU(p,s,s.netU),ir=irrR(p,s,s.netR);
+  $('apnote').textContent=`Aporte fixo de ${fU(p.usd)}/ano (${fU(p.usd/12)}/mês) · alocação de ${Math.round(tier(p.usd)*100)}%`+(cur==='BRL'?` · em reais, o aporte do último ano custa ${fR(s.rows[p.exit-1].cy)}`:'');
+  const who=$('cli').value.trim();
+  $('title').innerHTML=who?`${esc(who)}: o Evolution em <b>${p.exit} anos</b>`:'Quanto vira o aporte <b>em dólar</b>';
+  const head=view==='BRL'?s.netR:s.netU;
+  $('headline').textContent=`No cenário escolhido, ${fU(tU)} aportados em ${p.exit} anos viram ${view==='BRL'?fR(head):fU(head)} líquidos, uma TIR de ${pc(ir,1)} a.a. em reais e ${pc(iu,1)} a.a. em dólar.`;
+  $('kpis').innerHTML=`<div class="ev-k ev-big"><span>Valor líquido no resgate (ano ${p.exit})</span><b>${view==='BRL'?fR(s.netR):fU(s.netU)}</b><span>${view==='BRL'?fU(s.netU):fR(s.netR)} · dólar a R$ ${s.fxE.toFixed(2).replace('.',',')}</span></div>
+  <div class="ev-k"><span>TIR em reais</span><b>${pc(ir,1)}</b><span>em dólar: ${pc(iu,1)}</span></div>
+  <div class="ev-k"><span>Total aportado</span><b>${view==='BRL'?fR(s.cBRL):fU(tU)}</b><span>${view==='BRL'?fU(tU):fR(s.cBRL)}</span></div>
+  <div class="ev-k"><span>Taxas pagas</span><b>${fU(s.fees)}</b><span>bônus + extra: ${fU(s.bon+s.extra)}</span></div>`;
+  draw(p,s,band);last=[p,s,band];
+  const w=[];
+  if(p.exit<15&&p.exit<p.term)w.push('Resgate antes do 15º ano e antes do vencimento tem multa de resgate (valor das unidades iniciais remanescentes), que não está no cálculo.');
+  if(p.term<10)w.push('Prazos menores que 10 anos não recebem bônus de fidelidade.');
+  if(p.usd<1200)w.push('O aporte mínimo do plano é US$ 1.200 por ano.');
+  w.push(`Probabilidade de terminar com menos dólares do que aportou (antes do IR): ${pc(band.loss,0)} das simulações.`);
+  if(view==='BRL')w.push(`Mesmos aportes em reais na renda fixa Brasil (${pc(p.rf,1)} líquido a.a.): ${fR(s.rfv)}.`);
+  $('warns').innerHTML=w.map((t,i)=>`<div class="${i===0&&w.length>2?'ev-warn':'ev-note'}" style="margin-top:6px">${esc(t)}</div>`).join('');
+  const ks=[-2,-1,0,1,2];
+  $('scnote').textContent=`Retorno anualizado em ${p.exit} anos: média ${pc(p.mu,1)}, desvio do período ${pc(p.sd/Math.sqrt(p.exit),1)}. Valores líquidos de taxas${p.ir?' e de IR':''}.`;
+  $('sc').innerHTML='<thead><tr><th>Cenário</th><th>Retorno bruto a.a.</th><th>Valor final US$</th><th>Valor final R$</th><th>TIR US$</th><th>TIR R$</th></tr></thead><tbody>'+ks.map(k=>{const a=p.mu+k*p.sd/Math.sqrt(p.exit),q=sim(p,shock(p,Array(p.exit).fill(a)),fx);return `<tr class="${k===p.k?'hl':''}"><td>${k===0?'Média':(k>0?'+':'−')+Math.abs(k)+' desvio'+(Math.abs(k)>1?'s':'')}</td><td>${pc(a,1)}</td><td>${fU(q.netU)}</td><td>${fR(q.netR)}</td><td>${pc(irrU(p,q,q.netU),1)}</td><td>${pc(irrR(p,q,q.netR),1)}</td></tr>`}).join('')+'</tbody>';
+  $('yt').innerHTML='<thead><tr><th>Ano</th><th>Aporte US$</th><th>Aporte R$</th><th>Dólar (fim)</th><th>Taxas US$</th><th>Bônus US$</th><th>Saldo US$</th><th>Saldo R$</th></tr></thead><tbody>'+s.rows.map(r=>`<tr><td>${r.y}</td><td>${fU(r.c)}</td><td>${fR(r.cy)}</td><td>${r.fx.toFixed(2).replace('.',',')}</td><td>${fU(r.fee)}</td><td>${r.b?fU(r.b):''}</td><td>${fU(r.v)}</td><td>${fR(r.v*r.fx)}</td></tr>`).join('')+'</tbody>';
+}
+const ro=new ResizeObserver(()=>{if(last)draw(...last)});ro.observe($('ch'));
+run();
+}
+/* ===== MODULE:EVOLUTION:JS:END ===== */
 
 initRecados();
 initOrient();
@@ -11771,6 +12031,7 @@ initSucessao();
 initConsorcio();
 initOperacional();
 initAlavanc();
+initEvolution();
 
 
 /* ===== SHARED:JS:START (restaura o último módulo aberto — genérico, não mexer) ===== */
